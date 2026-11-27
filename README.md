@@ -1,4 +1,4 @@
-# Kidney-Detection
+# Chronic-Kidney-Disease-Predictors
 
 # **Project overview**
 
@@ -29,7 +29,7 @@ performance with 99.75% diagnosis accuracy.
 
 ●   Machine learning Model - Random Forest Regression, XGBoost
 
-![abcdfd](https://github.com/faseehahmed26/Kidney-Detection/blob/master/Screenshots/Picture_Arc.png?raw=true)
+![abcdfd](Screenshots/Picture_Arc.png)
 
 ## Application Features
 This Website uses  many techniques and algorithms and all other various tools to build a system
@@ -44,6 +44,6 @@ accurate percentage disease of the patient. The dataset and values go to the pre
 the system where the data is pre-processed for the future references and then the feature selection
 is done by the user where he will enter the various values.
 
-![qwe dfd](https://github.com/faseehahmed26/Kidney-Detection/blob/master/Screenshots/ckd_speed.gif?raw=true)
+![qwe dfd](Screenshots/ckd_speed.gif)
 
-If you would like to experiment with the [dataset](https://www.kaggle.com/datasets/akshayksingh/kidney-disease-dataset)  and the code at [Github](https://github.com/faseehahmed26/Kidney-Detection).
+If you would like to experiment with the [dataset](https://www.kaggle.com/datasets/akshayksingh/kidney-disease-dataset)  and the code at [Github](https://github.com/samiahmed14/Chronic-Kidney-Disease-Predictors).

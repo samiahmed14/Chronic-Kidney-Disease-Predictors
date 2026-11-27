@@ -52,6 +52,5 @@ The dataset were used from kaggle.
 ## I Hope this Will be Useful to practise the Machine Learning.
 - If you like this Project - Give me a Star⭐⭐
 - For more Intresting Project, Follow me in Github
-- [LinkedIN](https://www.linkedin.com/in/faseeh-ahmed-a2037b191/)
 #### Best regards:
-### Faseeh Ahmed😊
+### Sami Ahmed Mohammad
